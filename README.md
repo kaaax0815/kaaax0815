@@ -37,11 +37,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7911962830) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
-2. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7910333587) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
-3. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7907841595) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
-4. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7843425316) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
-5. 💪 Opened PR [#2991](https://github.com/wg-easy/wg-easy/pull/2991) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
+1. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7985663317) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
+2. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7911962830) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
+3. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7910333587) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
+4. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7907841595) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
+5. 🗣 Commented on [#2991](https://github.com/wg-easy/wg-easy/pull/2991#issuecomment-7843425316) in [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
 <!--END_SECTION:activity-->
 
 </details>
